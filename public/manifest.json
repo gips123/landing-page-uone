@@ -1,0 +1,27 @@
+{
+  "name": "UONE PAY - Payment Gateway",
+  "short_name": "UONE PAY",
+  "description": "Solusi pembayaran digital cepat dan aman untuk bisnis Anda",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e4572e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/Logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/Logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "finance", "productivity"],
+  "lang": "id",
+  "dir": "ltr"
+}

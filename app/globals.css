@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS variables for palette (optional for non-TW places) */
+:root {
+  --brand: #F18F01;
+  --burnt: #E4572E;
+  --sun: #F2C14E;
+  --cream: #FFF3D6;
+  --ink: #0B0B0B;
+}
+
+/* Smooth section reveal utility */
+.section-card {
+  @apply bg-white rounded-2xl shadow-soft border border-gray-100;
+}
+
+
